@@ -1,0 +1,121 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #f9d423, #ff4e50);
+  color: #222;
+  animation: fadeIn 1s ease-in;
+}
+
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+  background: linear-gradient(to right, #00c6ff, #0072ff);
+  color: white;
+  animation: slideDown 1s ease-out;
+}
+
+.hero h1 {
+  font-size: 3em;
+  margin-bottom: 10px;
+  animation: pulse 2s infinite;
+}
+
+.features {
+  background: white;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.features h2 {
+  color: #ff4e50;
+}
+
+.features ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+.features li {
+  margin: 10px 0;
+  font-size: 18px;
+  color: #444;
+}
+
+.simulator {
+  background: #fefefe;
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.simulator h2 {
+  margin-bottom: 20px;
+  color: #0072ff;
+}
+
+.innings-block {
+  margin-bottom: 20px;
+}
+
+.innings input {
+  width: 35px;
+  height: 35px;
+  margin: 3px;
+  font-size: 20px;
+  text-align: center;
+  border-radius: 6px;
+  border: 2px solid #ddd;
+  transition: transform 0.2s;
+}
+
+.innings input:focus {
+  transform: scale(1.1);
+  outline: none;
+  border-color: #0072ff;
+}
+
+button {
+  padding: 10px 20px;
+  font-size: 18px;
+  background-color: #00c853;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+button:hover {
+  background-color: #43a047;
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 22px;
+  font-weight: bold;
+  color: #d32f2f;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #333;
+  color: white;
+}
+
+/* Animations */
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+
+@keyframes slideDown {
+  from { transform: translateY(-30px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}

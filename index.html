@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Cricket Score Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <section class="hero">
+    <h1>🏏 Cricket Score Simulator</h1>
+    <p>Experience the thrill of a 6-ball showdown!</p>
+  </section>
+
+  <section class="features">
+    <h2>Why This Simulator?</h2>
+    <ul>
+      <li>✅ Simulate 1 over innings for two teams</li>
+      <li>✅ Enter runs or 'W' for wicket</li>
+      <li>✅ Instant result display</li>
+      <li>✅ Great for beginners learning JS</li>
+    </ul>
+  </section>
+
+  <section class="simulator">
+    <h2>Try it Now!</h2>
+
+    <div class="innings-block">
+      <h3>Innings 1</h3>
+      <div id="innings1" class="innings">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+      </div>
+    </div>
+
+    <div class="innings-block">
+      <h3>Innings 2</h3>
+      <div id="innings2" class="innings">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+        <input type="text" maxlength="1">
+      </div>
+    </div>
+
+    <button onclick="calculateResult()">Show Result</button>
+    <div id="result"></div>
+  </section>
+
+  <footer>
+    <p>🎓 Created by [Your Name] | Mini Project 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
